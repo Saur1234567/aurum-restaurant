@@ -260,5 +260,3 @@ vercel --prod
 **Database:** MySQL 8.0+
 
 ---
-
-*Built to match the Aurum luxury fine dining design reference exactly.*
